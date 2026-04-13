@@ -1,0 +1,30 @@
+# 数据目录
+extracted/
+converted/
+calibration_images/
+
+# 大文件
+*.bag
+*.zip
+
+# 生成的图片
+*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# 废弃/已合并的脚本
+convert_videos.py
+convert_seucm_to_kb.py
+compute_extrinsics.py
+extract_bag.py
+
+# 不需要跟踪的标定文件 (参数已在 config.yaml 或其他文件中)
+calibration/fisheye_camera.yaml
+calibration/pinhole_extrinsics.yaml
+
+# 研究文档
+deepresearch/
+plan/
+方案设计.md
